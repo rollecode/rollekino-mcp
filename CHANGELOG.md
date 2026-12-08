@@ -1,3 +1,7 @@
+### 1.1.2: 2026-12-08
+
+* Fix leaked connections hanging the server
+
 ### 1.1.1: 2026-09-28
 
 * Keep idle sessions for 24 hours
